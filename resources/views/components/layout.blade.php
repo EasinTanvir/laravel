@@ -8,12 +8,15 @@
 </head>
 <body>
 
+<header>
     <nav>
-        <ul>
-            <li><a href="/">Home</a></li>
-            <li><a href="/about">About</a></li>
+        <ul class="flex">
+            <x-link href="/">Home</x-link>
+            <x-link href="/about">About</x-link>
+            <x-link href="/jobs">Jobs</x-link>
         </ul>
     </nav>
+</header>
 
     {{ $slot }}
 
